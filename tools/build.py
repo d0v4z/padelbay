@@ -5,7 +5,7 @@ R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 sys.path.insert(0, os.path.join(R, 'tools'))
 import sipmenu  # copy of the Sip menu (same as the Sip site)
 
-URL = 'https://padelbay.vercel.app'
+URL = 'https://padelbaylb.vercel.app'
 
 def T(en, ar, tag='span', cls='', extra=''):
     c = f' class="{cls}"' if cls else ''
